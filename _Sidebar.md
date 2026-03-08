@@ -23,7 +23,7 @@
 
 ---
 * [[単体テスト実行結果]]
-（https://github.com/yamashiEngineer/restaurant-supply-order/wiki/%E5%8D%98%E4%BD%93%E3%83%86%E3%82%B9%E3%83%88）
+(https://github.com/yamashiEngineer/restaurant-supply-order/wiki/%E5%8D%98%E4%BD%93%E3%83%86%E3%82%B9%E3%83%88)
 
 ### リンク
 * [GitHub Repository](https://github.com/yamashiEngineer/restaurant-supply-order)
