@@ -14,14 +14,14 @@
 
 ---
 
-## 🛠️ 2. テスト実施報告 (Quality Assurance)
+## 🛠️ 2. テスト実施報告
 Javaエンジニアとしてのコーディング品質を証明するため、二段構えのテストを実施済みです。
 
-### 🧪 単体テスト (Unit Test)
+### 🧪 単体テスト
 * [✅ **単体テスト実行結果**](https://github.com/yamashiEngineer/restaurant-supply-order/wiki/%E5%8D%98%E4%BD%93%E3%83%86%E3%82%B9%E3%83%88)
     * JUnit 5 / Mockitoを用い、サービス層における主要ロジック（発注管理、ステータス遷移、認証処理）の正確性を検証。
 
-### 🔗 結合テスト (Integration Test)
+### 🔗 結合テスト
 * [📊 **結合テスト概要・計画書**](https://github.com/yamashiEngineer/restaurant-supply-order/wiki)
     * 画面からデータベースまでを通した、実業務シナリオに基づく検証。
 
@@ -32,7 +32,7 @@ Javaエンジニアとしてのコーディング品質を証明するため、�
 #### ⚠️ B. 入力チェック
 * [[B-1] 不正値入力の遮断](https://github.com/yamashiEngineer/restaurant-supply-order/wiki/%E7%B5%90%E5%90%88%E3%83%86%E3%82%B9%E3%83%88%EF%BC%88B%E2%80%901%EF%BC%89)
 
-#### 🔐 C. 権限・認可制御 (Authorization)
+#### 🔐 C. 権限・認可制御
 * [[C-1] 本部権限の表示確認](https://github.com/yamashiEngineer/restaurant-supply-order/wiki/%E7%B5%90%E5%90%88%E3%83%86%E3%82%B9%E3%83%88%EF%BC%88C%E2%80%901%EF%BC%89)
 * [[C-2] 店舗権限の非表示確認](https://github.com/yamashiEngineer/restaurant-supply-order/wiki/%E7%B5%90%E5%90%88%E3%83%86%E3%82%B9%E3%83%88%EF%BC%88C%E2%80%902%EF%BC%89)
 * [[C-3] ステータス履歴の連動](https://github.com/yamashiEngineer/restaurant-supply-order/wiki/%E7%B5%90%E5%90%88%E3%83%86%E3%82%B9%E3%83%88%EF%BC%88C%E2%80%903%EF%BC%89)
