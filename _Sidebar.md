@@ -1,5 +1,5 @@
 ### ドキュメント一覧
-* [[システム概要]](https://github.com/yamashiEngineer/restaurant-supply-order/wiki/%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E6%A6%82%E8%A6%81)
+* [システム概要](https://github.com/yamashiEngineer/restaurant-supply-order/wiki/%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E6%A6%82%E8%A6%81)
 * [[設計書一覧]]
 
 ### 🛠️ テスト実施報告
