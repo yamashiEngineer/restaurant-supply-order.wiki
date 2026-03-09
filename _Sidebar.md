@@ -22,8 +22,7 @@
 * [[D-2] 不一致時のバリデーション](https://github.com/yamashiEngineer/restaurant-supply-order/wiki/%E7%B5%90%E5%90%88%E3%83%86%E3%82%B9%E3%83%88%EF%BC%88D%E2%80%902%EF%BC%89)
 
 ---
-* [[単体テスト実行結果]]
-(https://github.com/yamashiEngineer/restaurant-supply-order/wiki/%E5%8D%98%E4%BD%93%E3%83%86%E3%82%B9%E3%83%88)
+* [[単体テスト実行結果]](https://github.com/yamashiEngineer/restaurant-supply-order/wiki/%E5%8D%98%E4%BD%93%E3%83%86%E3%82%B9%E3%83%88)
 
 ### リンク
 * [GitHub Repository](https://github.com/yamashiEngineer/restaurant-supply-order)
