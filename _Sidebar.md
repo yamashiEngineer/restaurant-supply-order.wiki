@@ -19,7 +19,7 @@ Javaエンジニアとしてのコーディング品質を証明するため、�
 
 ### 🧪 単体テスト (Unit Test)
 * [✅ **単体テスト実行結果**](https://github.com/yamashiEngineer/restaurant-supply-order/wiki/%E5%8D%98%E4%BD%93%E3%83%86%E3%82%B9%E3%83%88)
-    * JUnit 5 / Mockitoを用いた主要ロジック、バリデーション（単項目・相関チェック）の網羅的検証。
+    * JUnit 5 / Mockitoを用い、サービス層における主要ロジック（発注管理、ステータス遷移、認証処理）の正確性を検証。
 
 ### 🔗 結合テスト (Integration Test)
 * [📊 **結合テスト概要・計画書**](https://github.com/yamashiEngineer/restaurant-supply-order/wiki)
