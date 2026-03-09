@@ -45,7 +45,6 @@ Javaエンジニアとしてのコーディング品質を証明するため、�
 
 ## 💻 3. 開発リソース
 * [**GitHub Repository**](https://github.com/yamashiEngineer/restaurant-supply-order)
-    * ソースコード、環境構築手順、および利用技術の詳細はリポジトリのREADMEをご覧ください。
 
 
 
