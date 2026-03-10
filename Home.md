@@ -27,7 +27,7 @@
 | A-1 | **新規発注**：未登録備品が一覧に正しく表示されるか | 合格 | |
 | A-2 | **再発注**：既存備品への追加発注が独立した履歴として保存されるか | 合格 | |
 
-> **エビデンス（A-1）(https://github.com/yamashiEngineer/restaurant-supply-order/wiki/%E7%B5%90%E5%90%88%E3%83%86%E3%82%B9%E3%83%88%EF%BC%88A%E2%80%901%EF%BC%89)**
+> **エビデンス（A-1）**(https://github.com/yamashiEngineer/restaurant-supply-order/wiki/%E7%B5%90%E5%90%88%E3%83%86%E3%82%B9%E3%83%88%EF%BC%88A%E2%80%901%EF%BC%89)
 > * 
 > * 
 
