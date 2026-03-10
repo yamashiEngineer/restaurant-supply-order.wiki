@@ -22,7 +22,7 @@ Javaエンジニアとしてのコーディング品質を証明するため、�
     * JUnit 5 / Mockitoを用い、サービス層における主要ロジック（発注管理、ステータス遷移、認証処理）の正確性を検証。
 
 ### 🔗 結合テスト
-* [📊 **結合テスト概要・計画書**](https://github.com/yamashiEngineer/restaurant-supply-order/wiki)
+* [📊 **結合テスト概要・計画書**](https://github.com/yamashiEngineer/restaurant-supply-order/wiki/%E7%B5%90%E5%90%88%E3%83%86%E3%82%B9%E3%83%88)
     * 画面からデータベースまでを通した、実業務シナリオに基づく検証。
 
 #### 📦 A. 発注機能
