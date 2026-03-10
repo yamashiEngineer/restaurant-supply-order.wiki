@@ -29,7 +29,6 @@
 
 > [エビデンス（A-1）](https://github.com/yamashiEngineer/restaurant-supply-order/wiki/%E7%B5%90%E5%90%88%E3%83%86%E3%82%B9%E3%83%88%EF%BC%88A%E2%80%901%EF%BC%89)
 >  
->  
 
 ### 3.2 セキュリティ・バリデーション
 | ID | シナリオ | 結果 | 備考 |
@@ -38,8 +37,8 @@
 | D-1 | **パスワード変更**：変更後に旧パスワードでログイン不能になるか | 合格 | 運用の安全性を確認 |
 | D-2 | **パス不一致**：確認用入力相違時に更新が阻止されるか | 合格 | |
 
-> **エビデンス（D-1）**
-> * 
+> [エビデンス（D-1）](https://github.com/yamashiEngineer/restaurant-supply-order/wiki/%E7%B5%90%E5%90%88%E3%83%86%E3%82%B9%E3%83%88%EF%BC%88D%E2%80%901%EF%BC%89)
+>  
 
 ### 3.3 権限による認可制御 (Authorization)
 | ID | シナリオ | 結果 | 備考 |
